@@ -1,0 +1,8 @@
+/home/saksham-gupta/Desktop/dfi_lfx_hw/software/build/CMakeFiles/intrinsics_gen.dir
+/home/saksham-gupta/Desktop/dfi_lfx_hw/software/build/CMakeFiles/vt_gen.dir
+/home/saksham-gupta/Desktop/dfi_lfx_hw/software/build/CMakeFiles/omp_gen.dir
+/home/saksham-gupta/Desktop/dfi_lfx_hw/software/build/CMakeFiles/acc_gen.dir
+/home/saksham-gupta/Desktop/dfi_lfx_hw/software/build/CMakeFiles/target_parser_gen.dir
+/home/saksham-gupta/Desktop/dfi_lfx_hw/software/build/CMakeFiles/MemOpCounter.dir
+/home/saksham-gupta/Desktop/dfi_lfx_hw/software/build/CMakeFiles/edit_cache.dir
+/home/saksham-gupta/Desktop/dfi_lfx_hw/software/build/CMakeFiles/rebuild_cache.dir

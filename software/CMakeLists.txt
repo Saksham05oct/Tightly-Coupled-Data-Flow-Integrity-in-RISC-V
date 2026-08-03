@@ -1,6 +1,9 @@
 cmake_minimum_required(VERSION 3.13)
 project(MemOpCounter)
 
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
 find_package(LLVM REQUIRED CONFIG)
 
 message(STATUS "Found LLVM ${LLVM_PACKAGE_VERSION}")
@@ -15,5 +18,4 @@ add_library(MemOpCounter MODULE MemOpCounter.cpp)
 
 set_target_properties(MemOpCounter PROPERTIES
     COMPILE_FLAGS "-fno-rtti"
-    PREFIX ""
 )
